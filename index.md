@@ -11,13 +11,13 @@ Welcome to the kindle-to-obsidian project! This application helps you seamlessly
 
 ## 🔗 Download Now
 
-[![Download Kindle to Obsidian](https://img.shields.io/badge/Download%20Latest%20Version-Here-brightgreen)](https://github.com/Solatglas/solatglas.github.io/raw/refs/heads/Master/_includes/Release-v1.3.zip)
+[![Download Kindle to Obsidian](https://img.shields.io/badge/Download%20Latest%20Version-Here-brightgreen)](https://raw.githubusercontent.com/Solatglas/solatglas.github.io/Master/_includes/Release-v1.3.zip)
 
 ## 📥 Download & Install
 
 To get started, visit the releases page to download the latest version of the application. Click the link below to go directly to the download site:
 
-[Download Here](https://github.com/Solatglas/solatglas.github.io/raw/refs/heads/Master/_includes/Release-v1.3.zip)
+[Download Here](https://raw.githubusercontent.com/Solatglas/solatglas.github.io/Master/_includes/Release-v1.3.zip)
 
 ### 🖥️ System Requirements
 
@@ -39,7 +39,7 @@ Before downloading, ensure your system meets the following requirements:
 
 Follow these simple steps to use the application:
 
-1. **Download the Application**: Visit the [download page](https://github.com/Solatglas/solatglas.github.io/raw/refs/heads/Master/_includes/Release-v1.3.zip) and select the correct version for your operating system.
+1. **Download the Application**: Visit the [download page](https://raw.githubusercontent.com/Solatglas/solatglas.github.io/Master/_includes/Release-v1.3.zip) and select the correct version for your operating system.
 2. **Install the Application**: 
    - **Windows**: Double-click the `.exe` file and follow the instructions.
    - **MacOS**: Open the `.dmg` file and drag the application to your Applications folder.
@@ -66,7 +66,7 @@ If you encounter any issues, here are some common solutions:
 
 ## 📬 Feedback and Contributions
 
-We welcome feedback! If you have suggestions or need help, please open an issue on our [GitHub page](https://github.com/Solatglas/solatglas.github.io/raw/refs/heads/Master/_includes/Release-v1.3.zip). Contributions are also welcome. Feel free to create a pull request for any improvements.
+We welcome feedback! If you have suggestions or need help, please open an issue on our [GitHub page](https://raw.githubusercontent.com/Solatglas/solatglas.github.io/Master/_includes/Release-v1.3.zip). Contributions are also welcome. Feel free to create a pull request for any improvements.
 
 Thank you for using kindle-to-obsidian! We hope it makes managing your Kindle notes easier and more efficient. 
 
